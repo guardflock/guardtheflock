@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-29T13:27:26.042001Z",
+  "updatedAt": "2026-11-29T22:42:17.221811Z",
   "sourcesUpdated": 6,
   "sources": [
     "Spiritual Sounding Board",
-    "Surviving Church",
     "The Roys Report",
+    "Surviving Church",
     "ECA Global",
     "Abuse Tracker (Bishop Accountability)",
     "MinistryWatch"
@@ -13,6 +13,14 @@
   "sourceCount": 17,
   "itemCount": 17,
   "items": [
+    {
+      "title": "Abuse victims find voice, seek change in Duluth Vineyard lawsuits",
+      "link": "https://www.bishop-accountability.org/2026/11/abuse-victims-find-voice-seek-change-in-duluth-vineyard-lawsuits/",
+      "date": "2026-11-29T13:59:52Z",
+      "source": "Abuse Tracker (Bishop Accountability)",
+      "cat": "accountability",
+      "topic": "investigations"
+    },
     {
       "title": "Dallas criminal case stalls for ex-priest accused of child sex abuse and victims want to know why",
       "link": "https://www.bishop-accountability.org/2026/11/dallas-criminal-case-stalls-for-ex-priest/",
@@ -36,14 +44,6 @@
       "source": "Abuse Tracker (Bishop Accountability)",
       "cat": "accountability",
       "topic": "safeguarding"
-    },
-    {
-      "title": "A Tsunami of Controversy Hits the Italian Church After the Release of Data on Sexual Abuse from 2001 to 2021",
-      "link": "https://www.bishop-accountability.org/2026/11/a-tsunami-of-controversy-hits-the-italian-church/",
-      "date": "2026-11-28T14:12:48Z",
-      "source": "Abuse Tracker (Bishop Accountability)",
-      "cat": "accountability",
-      "topic": "investigations"
     },
     {
       "title": "Pentecostal network revokes former IHOPKC leader’s credentials",
