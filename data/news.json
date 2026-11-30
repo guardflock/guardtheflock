@@ -1,18 +1,35 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-29T22:42:17.221811Z",
-  "sourcesUpdated": 6,
+  "updatedAt": "2026-11-30T08:32:16.663804Z",
+  "sourcesUpdated": 7,
   "sources": [
     "Spiritual Sounding Board",
-    "The Roys Report",
+    "Christian Post",
     "Surviving Church",
-    "ECA Global",
+    "The Roys Report",
     "Abuse Tracker (Bishop Accountability)",
+    "ECA Global",
     "MinistryWatch"
   ],
   "sourceCount": 17,
-  "itemCount": 17,
+  "itemCount": 19,
   "items": [
+    {
+      "title": "How a Christmas gift box helped spark a genocide survivor's faith in Christ",
+      "link": "https://www.christianpost.com/news/how-a-gift-box-sparked-a-genocide-survivors-faith-in-christ.html",
+      "date": "2026-11-30T05:47:00Z",
+      "source": "Christian Post",
+      "cat": "evangelical",
+      "topic": "safeguarding"
+    },
+    {
+      "title": "Karlijn Demasure on Listening to Survivors of Clergy Abuse",
+      "link": "https://www.bishop-accountability.org/2026/11/karlijn-demasure-on-listening-to-survivors-of-clergy-abuse/",
+      "date": "2026-11-29T22:44:02Z",
+      "source": "Abuse Tracker (Bishop Accountability)",
+      "cat": "accountability",
+      "topic": "safeguarding"
+    },
     {
       "title": "Abuse victims find voice, seek change in Duluth Vineyard lawsuits",
       "link": "https://www.bishop-accountability.org/2026/11/abuse-victims-find-voice-seek-change-in-duluth-vineyard-lawsuits/",
