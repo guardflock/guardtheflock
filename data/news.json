@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T01:09:02.948980Z",
+  "updatedAt": "2026-12-04T13:54:12.554857Z",
   "sourcesUpdated": 8,
   "sources": [
     "Spiritual Sounding Board",
@@ -8,25 +8,65 @@
     "Crux — Catholic News",
     "Surviving Church",
     "The Roys Report",
-    "Abuse Tracker (Bishop Accountability)",
+    "ECA Global",
     "MinistryWatch",
-    "ECA Global"
+    "Abuse Tracker (Bishop Accountability)"
   ],
   "sourceCount": 17,
-  "itemCount": 22,
+  "itemCount": 20,
   "items": [
+    {
+      "title": "PCPM report highlights vulnerable adults, spiritual abuse, gaslighting",
+      "link": "https://www.bishop-accountability.org/2026/12/pcpm-report-highlights-vulnerable-adults-spiritual-abuse-gaslighting/",
+      "date": "2026-12-04T13:52:39Z",
+      "source": "Abuse Tracker (Bishop Accountability)",
+      "cat": "accountability",
+      "topic": "spiritual-abuse"
+    },
+    {
+      "title": "St. Cloud priest accused of criminal sexual conduct pleads guilty",
+      "link": "https://www.bishop-accountability.org/2026/12/st-cloud-priest-accused-of-criminal-sexual-conduct-pleads-guilty/",
+      "date": "2026-12-04T13:49:27Z",
+      "source": "Abuse Tracker (Bishop Accountability)",
+      "cat": "accountability",
+      "topic": "investigations"
+    },
+    {
+      "title": "Church leader charged with child sex crimes after FBI investigation in Charlotte",
+      "link": "https://www.bishop-accountability.org/2026/12/church-leader-charged-with-child-sex-crimes-after-fbi-investigation-in-charlotte/",
+      "date": "2026-12-04T13:44:41Z",
+      "source": "Abuse Tracker (Bishop Accountability)",
+      "cat": "accountability",
+      "topic": "investigations"
+    },
+    {
+      "title": "Former Tehachapi youth pastor pleads no contest to inappropriately touching teen girl",
+      "link": "https://www.bishop-accountability.org/2026/12/former-tehachapi-youth-pastor-pleads-no-contest-to-inappropriately-touching-teen-girl/",
+      "date": "2026-12-04T13:42:07Z",
+      "source": "Abuse Tracker (Bishop Accountability)",
+      "cat": "accountability",
+      "topic": "investigations"
+    },
+    {
+      "title": "Former Lynchburg pastor convicted of raping teen in 2024",
+      "link": "https://www.bishop-accountability.org/2026/12/former-lynchburg-pastor-convicted-of-raping-teen-in-2024/",
+      "date": "2026-12-04T13:37:23Z",
+      "source": "Abuse Tracker (Bishop Accountability)",
+      "cat": "accountability",
+      "topic": "investigations"
+    },
+    {
+      "title": "Former Baptist seminary board chair charged with sex offenses involving teenager",
+      "link": "https://www.bishop-accountability.org/2026/12/former-baptist-seminary-board-chair-charged-with-sex-offenses-involving-teenager/",
+      "date": "2026-12-04T13:35:36Z",
+      "source": "Abuse Tracker (Bishop Accountability)",
+      "cat": "accountability",
+      "topic": "investigations"
+    },
     {
       "title": "Former IHOP University President David Sliker’s record under fire after pastoral installation",
       "link": "https://www.christianpost.com/news/pastor-david-slikers-record-under-fire-after-pastoral-hire.html",
       "date": "2026-12-03T21:12:00Z",
-      "source": "Christian Post",
-      "cat": "evangelical",
-      "topic": "investigations"
-    },
-    {
-      "title": "North Carolina deacon, seminary trustee charged with child sex crimes",
-      "link": "https://www.christianpost.com/news/nc-deacon-seminary-trustee-charged-with-child-sex-crimes.html",
-      "date": "2026-12-03T19:21:02Z",
       "source": "Christian Post",
       "cat": "evangelical",
       "topic": "investigations"
@@ -38,62 +78,6 @@
       "source": "Crux — Catholic News",
       "cat": "catholic",
       "topic": "spiritual-abuse"
-    },
-    {
-      "title": "SNAP Blasts San Diego Bankruptcy Ruling That Keeps Survivors Waiting",
-      "link": "https://www.bishop-accountability.org/2026/12/snap-blasts-san-diego-bankruptcy-ruling-that-keeps-survivors-waiting/",
-      "date": "2026-12-03T14:48:04Z",
-      "source": "Abuse Tracker (Bishop Accountability)",
-      "cat": "accountability",
-      "topic": "safeguarding"
-    },
-    {
-      "title": "High Court adds 642 people as ‘co-defendants’ of Christian Brothers abuse allegations",
-      "link": "https://www.bishop-accountability.org/2026/12/high-court-adds-642-people-as-co-defendants-of-christian-brothers-abuse-allegations/",
-      "date": "2026-12-03T14:36:55Z",
-      "source": "Abuse Tracker (Bishop Accountability)",
-      "cat": "accountability",
-      "topic": "investigations"
-    },
-    {
-      "title": "Vatican report finds ‘many’ of the world’s nuns and friars abused by superiors",
-      "link": "https://www.bishop-accountability.org/2026/12/vatican-report-finds-many-of-the-worlds-nuns-and-friars-abused-by-superiors/",
-      "date": "2026-12-03T14:29:38Z",
-      "source": "Abuse Tracker (Bishop Accountability)",
-      "cat": "accountability",
-      "topic": "spiritual-abuse"
-    },
-    {
-      "title": "Vatican anti-abuse body accuses Catholic Church of ‘gaslighting’ victims",
-      "link": "https://www.bishop-accountability.org/2026/12/vatican-anti-abuse-body-accuses-catholic-church-of-gaslighting-victims/",
-      "date": "2026-12-03T14:26:57Z",
-      "source": "Abuse Tracker (Bishop Accountability)",
-      "cat": "accountability",
-      "topic": "investigations"
-    },
-    {
-      "title": "Protection of Minors: Third Safeguarding Report urges justice in truth",
-      "link": "https://www.bishop-accountability.org/2026/12/protection-of-minors-third-safeguarding-report-urges-justice-in-truth/",
-      "date": "2026-12-03T14:24:11Z",
-      "source": "Abuse Tracker (Bishop Accountability)",
-      "cat": "accountability",
-      "topic": "safeguarding"
-    },
-    {
-      "title": "Georgia Baptist university concealed administrator’s sexual abuse, lawsuit states",
-      "link": "https://www.bishop-accountability.org/2026/12/georgia-baptist-university-concealed-administrators-sexual-abuse-lawsuit-states/",
-      "date": "2026-12-03T14:21:14Z",
-      "source": "Abuse Tracker (Bishop Accountability)",
-      "cat": "accountability",
-      "topic": "investigations"
-    },
-    {
-      "title": "Former student files suit against Truett McConnell and Caner",
-      "link": "https://www.bishop-accountability.org/2026/12/former-student-files-suit-against-truett-mcconnell-and-caner/",
-      "date": "2026-12-03T14:18:41Z",
-      "source": "Abuse Tracker (Bishop Accountability)",
-      "cat": "accountability",
-      "topic": "investigations"
     },
     {
       "title": "ACNA Archbishop Steve Wood Found Guilty of Violating Ordination Vows Wood was conversely found not guilty of sexual immorality or abuse of church power.",
