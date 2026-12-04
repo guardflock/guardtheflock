@@ -1,77 +1,120 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-02T21:38:51.924612Z",
-  "sourcesUpdated": 5,
+  "updatedAt": "2026-12-04T01:09:02.948980Z",
+  "sourcesUpdated": 8,
   "sources": [
     "Spiritual Sounding Board",
+    "Christian Post",
+    "Crux — Catholic News",
     "Surviving Church",
     "The Roys Report",
-    "ECA Global",
-    "Abuse Tracker (Bishop Accountability)"
+    "Abuse Tracker (Bishop Accountability)",
+    "MinistryWatch",
+    "ECA Global"
   ],
   "sourceCount": 17,
-  "itemCount": 17,
+  "itemCount": 22,
   "items": [
     {
-      "title": "Survivors hopeful that PA statute of limitations bill will pass",
-      "link": "https://www.bishop-accountability.org/2026/12/survivors-hopeful-that-pa-statute-of-limitations-bill-will-pass/",
-      "date": "2026-12-02T13:23:36Z",
+      "title": "Former IHOP University President David Sliker’s record under fire after pastoral installation",
+      "link": "https://www.christianpost.com/news/pastor-david-slikers-record-under-fire-after-pastoral-hire.html",
+      "date": "2026-12-03T21:12:00Z",
+      "source": "Christian Post",
+      "cat": "evangelical",
+      "topic": "investigations"
+    },
+    {
+      "title": "North Carolina deacon, seminary trustee charged with child sex crimes",
+      "link": "https://www.christianpost.com/news/nc-deacon-seminary-trustee-charged-with-child-sex-crimes.html",
+      "date": "2026-12-03T19:21:02Z",
+      "source": "Christian Post",
+      "cat": "evangelical",
+      "topic": "investigations"
+    },
+    {
+      "title": "Vatican finds ‘exploding’ caseload of nuns and friars in religious orders abused by superiors",
+      "link": "https://cruxnow.com/vatican/2026/12/explosive-report-on-abuse-put-out-by-vatican-agency/",
+      "date": "2026-12-03T14:54:05Z",
+      "source": "Crux — Catholic News",
+      "cat": "catholic",
+      "topic": "spiritual-abuse"
+    },
+    {
+      "title": "SNAP Blasts San Diego Bankruptcy Ruling That Keeps Survivors Waiting",
+      "link": "https://www.bishop-accountability.org/2026/12/snap-blasts-san-diego-bankruptcy-ruling-that-keeps-survivors-waiting/",
+      "date": "2026-12-03T14:48:04Z",
+      "source": "Abuse Tracker (Bishop Accountability)",
+      "cat": "accountability",
+      "topic": "safeguarding"
+    },
+    {
+      "title": "High Court adds 642 people as ‘co-defendants’ of Christian Brothers abuse allegations",
+      "link": "https://www.bishop-accountability.org/2026/12/high-court-adds-642-people-as-co-defendants-of-christian-brothers-abuse-allegations/",
+      "date": "2026-12-03T14:36:55Z",
       "source": "Abuse Tracker (Bishop Accountability)",
       "cat": "accountability",
       "topic": "investigations"
     },
     {
-      "title": "Davidson announces reintroduction of legislation to provide access to the justice system for survivors of childhood sexual abuse",
-      "link": "https://www.bishop-accountability.org/2026/12/davidson-announces-reintroduction-of-legislation-to-provide-access-to-the-justice-system-for-survivors-of-childhood-sexual-abuse/",
-      "date": "2026-12-02T13:20:35Z",
+      "title": "Vatican report finds ‘many’ of the world’s nuns and friars abused by superiors",
+      "link": "https://www.bishop-accountability.org/2026/12/vatican-report-finds-many-of-the-worlds-nuns-and-friars-abused-by-superiors/",
+      "date": "2026-12-03T14:29:38Z",
+      "source": "Abuse Tracker (Bishop Accountability)",
+      "cat": "accountability",
+      "topic": "spiritual-abuse"
+    },
+    {
+      "title": "Vatican anti-abuse body accuses Catholic Church of ‘gaslighting’ victims",
+      "link": "https://www.bishop-accountability.org/2026/12/vatican-anti-abuse-body-accuses-catholic-church-of-gaslighting-victims/",
+      "date": "2026-12-03T14:26:57Z",
       "source": "Abuse Tracker (Bishop Accountability)",
       "cat": "accountability",
       "topic": "investigations"
     },
     {
-      "title": "Chatsworth pastor sentenced to life for raping boy he counselled",
-      "link": "https://www.bishop-accountability.org/2026/12/chatsworth-pastor-sentenced-to-life-for-raping-boy-he-counselled/",
-      "date": "2026-12-02T13:15:03Z",
+      "title": "Protection of Minors: Third Safeguarding Report urges justice in truth",
+      "link": "https://www.bishop-accountability.org/2026/12/protection-of-minors-third-safeguarding-report-urges-justice-in-truth/",
+      "date": "2026-12-03T14:24:11Z",
+      "source": "Abuse Tracker (Bishop Accountability)",
+      "cat": "accountability",
+      "topic": "safeguarding"
+    },
+    {
+      "title": "Georgia Baptist university concealed administrator’s sexual abuse, lawsuit states",
+      "link": "https://www.bishop-accountability.org/2026/12/georgia-baptist-university-concealed-administrators-sexual-abuse-lawsuit-states/",
+      "date": "2026-12-03T14:21:14Z",
       "source": "Abuse Tracker (Bishop Accountability)",
       "cat": "accountability",
       "topic": "investigations"
     },
     {
-      "title": "Kerala: Retired Priest Fr John Bosco, 73, Arrested For Allegedly Sexually Harassing Minor Boy",
-      "link": "https://www.bishop-accountability.org/2026/12/kerala-retired-priest-fr-john-bosco-73-arrested-for-allegedly-sexually-harassing-minor-boy/",
-      "date": "2026-12-02T13:10:53Z",
+      "title": "Former student files suit against Truett McConnell and Caner",
+      "link": "https://www.bishop-accountability.org/2026/12/former-student-files-suit-against-truett-mcconnell-and-caner/",
+      "date": "2026-12-03T14:18:41Z",
       "source": "Abuse Tracker (Bishop Accountability)",
       "cat": "accountability",
       "topic": "investigations"
     },
     {
-      "title": "Arkansas Court Upholds Lookback Window for Child Sexual Abuse Lawsuits",
-      "link": "https://www.bishop-accountability.org/2026/12/arkansas-court-upholds-lookback-window-for-child-sexual-abuse-lawsuits/",
-      "date": "2026-12-02T13:08:52Z",
-      "source": "Abuse Tracker (Bishop Accountability)",
+      "title": "ACNA Archbishop Steve Wood Found Guilty of Violating Ordination Vows Wood was conversely found not guilty of sexual immorality or abuse of church power.",
+      "link": "https://ministrywatch.com/acna-archbishop-steve-wood-found-guilty-of-violating-ordination-vows/",
+      "date": "2026-12-03T11:46:14Z",
+      "source": "MinistryWatch",
       "cat": "accountability",
-      "topic": "investigations"
+      "topic": "church-accountability"
     },
     {
-      "title": "Employee of church’s after-school program in North Augusta is charged with touching boy",
-      "link": "https://www.bishop-accountability.org/2026/12/employee-of-churchs-after-school-program-in-north-augusta-is-charged-with-touching-boy/",
-      "date": "2026-12-02T13:06:24Z",
-      "source": "Abuse Tracker (Bishop Accountability)",
-      "cat": "accountability",
-      "topic": "investigations"
-    },
-    {
-      "title": "Indiana pastor arrested for sexually abusing teen a decade ago",
-      "link": "https://roysreport.com/indiana-pastor-arrested-for-sexually-abusing-teen-a-decade-ago/",
-      "date": "2026-12-01T21:07:09Z",
+      "title": "Former student sues Truett McConnell University and Emir Caner, alleging they knew of sexual abuse by VP",
+      "link": "https://roysreport.com/former-student-sues-truett-mcconnell-university-and-emir-caner-alleging-they-knew-of-sexual-abuse-by-vp/",
+      "date": "2026-12-03T00:00:17Z",
       "source": "The Roys Report",
       "cat": "accountability",
       "topic": "investigations"
     },
     {
-      "title": "Alabama pastor arrested for second time this year on 14 child sex crimes",
-      "link": "https://roysreport.com/alabama-pastor-arrested-for-second-time-this-year-on-14-child-sex-crimes/",
-      "date": "2026-11-30T22:12:48Z",
+      "title": "Arkansas Supreme Court upholds law extending period for child sexual abuse victims to file claims",
+      "link": "https://roysreport.com/arkansas-supreme-court-upholds-law-extending-period-for-child-sexual-abuse-victims-to-file-claims/",
+      "date": "2026-12-02T22:52:26Z",
       "source": "The Roys Report",
       "cat": "accountability",
       "topic": "investigations"
