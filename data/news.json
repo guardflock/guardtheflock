@@ -1,20 +1,35 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T13:54:12.554857Z",
-  "sourcesUpdated": 8,
+  "updatedAt": "2026-12-04T23:17:19.620803Z",
+  "sourcesUpdated": 7,
   "sources": [
     "Spiritual Sounding Board",
-    "Christian Post",
     "Crux — Catholic News",
     "Surviving Church",
     "The Roys Report",
+    "Abuse Tracker (Bishop Accountability)",
     "ECA Global",
-    "MinistryWatch",
-    "Abuse Tracker (Bishop Accountability)"
+    "MinistryWatch"
   ],
   "sourceCount": 17,
-  "itemCount": 20,
+  "itemCount": 18,
   "items": [
+    {
+      "title": "Another victim alleges sexual abuse by late Rev. George Clements, demands Archdiocese investigation",
+      "link": "https://www.bishop-accountability.org/2026/12/another-victim-alleges-sexual-abuse-by-late-rev-george-clements-demands-archdiocese-investigation/",
+      "date": "2026-12-04T14:03:20Z",
+      "source": "Abuse Tracker (Bishop Accountability)",
+      "cat": "accountability",
+      "topic": "investigations"
+    },
+    {
+      "title": "Vatican panel report says some child sex abuse victims have felt gaslighted by Catholic orders, dioceses",
+      "link": "https://www.bishop-accountability.org/2026/12/vatican-panel-report-says-some-child-sex-abuse-victims-have-felt-gaslighted-by-catholic-orders-dioceses/",
+      "date": "2026-12-04T13:57:42Z",
+      "source": "Abuse Tracker (Bishop Accountability)",
+      "cat": "accountability",
+      "topic": "safeguarding"
+    },
     {
       "title": "PCPM report highlights vulnerable adults, spiritual abuse, gaslighting",
       "link": "https://www.bishop-accountability.org/2026/12/pcpm-report-highlights-vulnerable-adults-spiritual-abuse-gaslighting/",
@@ -48,30 +63,6 @@
       "topic": "investigations"
     },
     {
-      "title": "Former Lynchburg pastor convicted of raping teen in 2024",
-      "link": "https://www.bishop-accountability.org/2026/12/former-lynchburg-pastor-convicted-of-raping-teen-in-2024/",
-      "date": "2026-12-04T13:37:23Z",
-      "source": "Abuse Tracker (Bishop Accountability)",
-      "cat": "accountability",
-      "topic": "investigations"
-    },
-    {
-      "title": "Former Baptist seminary board chair charged with sex offenses involving teenager",
-      "link": "https://www.bishop-accountability.org/2026/12/former-baptist-seminary-board-chair-charged-with-sex-offenses-involving-teenager/",
-      "date": "2026-12-04T13:35:36Z",
-      "source": "Abuse Tracker (Bishop Accountability)",
-      "cat": "accountability",
-      "topic": "investigations"
-    },
-    {
-      "title": "Former IHOP University President David Sliker’s record under fire after pastoral installation",
-      "link": "https://www.christianpost.com/news/pastor-david-slikers-record-under-fire-after-pastoral-hire.html",
-      "date": "2026-12-03T21:12:00Z",
-      "source": "Christian Post",
-      "cat": "evangelical",
-      "topic": "investigations"
-    },
-    {
       "title": "Vatican finds ‘exploding’ caseload of nuns and friars in religious orders abused by superiors",
       "link": "https://cruxnow.com/vatican/2026/12/explosive-report-on-abuse-put-out-by-vatican-agency/",
       "date": "2026-12-03T14:54:05Z",
@@ -91,14 +82,6 @@
       "title": "Former student sues Truett McConnell University and Emir Caner, alleging they knew of sexual abuse by VP",
       "link": "https://roysreport.com/former-student-sues-truett-mcconnell-university-and-emir-caner-alleging-they-knew-of-sexual-abuse-by-vp/",
       "date": "2026-12-03T00:00:17Z",
-      "source": "The Roys Report",
-      "cat": "accountability",
-      "topic": "investigations"
-    },
-    {
-      "title": "Arkansas Supreme Court upholds law extending period for child sexual abuse victims to file claims",
-      "link": "https://roysreport.com/arkansas-supreme-court-upholds-law-extending-period-for-child-sexual-abuse-victims-to-file-claims/",
-      "date": "2026-12-02T22:52:26Z",
       "source": "The Roys Report",
       "cat": "accountability",
       "topic": "investigations"
