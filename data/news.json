@@ -1,19 +1,43 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T07:54:27.107901Z",
+  "updatedAt": "2026-12-05T17:15:22.681372Z",
   "sourcesUpdated": 7,
   "sources": [
     "Abuse Tracker (Bishop Accountability)",
     "Spiritual Sounding Board",
     "Baptist News Global",
     "Crux — Catholic News",
-    "ECA Global",
     "Surviving Church",
+    "ECA Global",
     "MinistryWatch"
   ],
   "sourceCount": 17,
   "itemCount": 18,
   "items": [
+    {
+      "title": "Church can’t monitor priests convicted of sexual abuse",
+      "link": "https://www.bishop-accountability.org/2026/12/church-cant-monitor-priests-convicted-of-sexual-abuse/",
+      "date": "2026-12-05T13:53:43Z",
+      "source": "Abuse Tracker (Bishop Accountability)",
+      "cat": "accountability",
+      "topic": "investigations"
+    },
+    {
+      "title": "Former Vandalia Christian teacher faces federal charges in case involving AI-manipulated student images",
+      "link": "https://www.bishop-accountability.org/2026/12/former-vandalia-christian-teacher-faces-federal-charges-in-case-involving-ai-manipulated-student-images/",
+      "date": "2026-12-05T13:49:44Z",
+      "source": "Abuse Tracker (Bishop Accountability)",
+      "cat": "accountability",
+      "topic": "investigations"
+    },
+    {
+      "title": "Vatican abuse report: High-risk environments, systemic failures",
+      "link": "https://www.bishop-accountability.org/2026/12/vatican-abuse-report-high-risk-environments-systemic-failures/",
+      "date": "2026-12-05T13:42:59Z",
+      "source": "Abuse Tracker (Bishop Accountability)",
+      "cat": "accountability",
+      "topic": "safeguarding"
+    },
     {
       "title": "Vatican finds ‘exploding’ caseload of nuns and friars in religious orders abused by superiors",
       "link": "https://baptistnews.com/article/vatican-finds-exploding-caseload-of-nuns-and-friars-in-religious-orders-abused-by-superiors/",
@@ -45,30 +69,6 @@
       "source": "Abuse Tracker (Bishop Accountability)",
       "cat": "accountability",
       "topic": "spiritual-abuse"
-    },
-    {
-      "title": "St. Cloud priest accused of criminal sexual conduct pleads guilty",
-      "link": "https://www.bishop-accountability.org/2026/12/st-cloud-priest-accused-of-criminal-sexual-conduct-pleads-guilty/",
-      "date": "2026-12-04T13:49:27Z",
-      "source": "Abuse Tracker (Bishop Accountability)",
-      "cat": "accountability",
-      "topic": "investigations"
-    },
-    {
-      "title": "Church leader charged with child sex crimes after FBI investigation in Charlotte",
-      "link": "https://www.bishop-accountability.org/2026/12/church-leader-charged-with-child-sex-crimes-after-fbi-investigation-in-charlotte/",
-      "date": "2026-12-04T13:44:41Z",
-      "source": "Abuse Tracker (Bishop Accountability)",
-      "cat": "accountability",
-      "topic": "investigations"
-    },
-    {
-      "title": "Former Tehachapi youth pastor pleads no contest to inappropriately touching teen girl",
-      "link": "https://www.bishop-accountability.org/2026/12/former-tehachapi-youth-pastor-pleads-no-contest-to-inappropriately-touching-teen-girl/",
-      "date": "2026-12-04T13:42:07Z",
-      "source": "Abuse Tracker (Bishop Accountability)",
-      "cat": "accountability",
-      "topic": "investigations"
     },
     {
       "title": "Vatican finds ‘exploding’ caseload of nuns and friars in religious orders abused by superiors",
