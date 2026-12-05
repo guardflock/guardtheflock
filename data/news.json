@@ -1,19 +1,27 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T23:17:19.620803Z",
+  "updatedAt": "2026-12-05T07:54:27.107901Z",
   "sourcesUpdated": 7,
   "sources": [
-    "Spiritual Sounding Board",
-    "Crux — Catholic News",
-    "Surviving Church",
-    "The Roys Report",
     "Abuse Tracker (Bishop Accountability)",
+    "Spiritual Sounding Board",
+    "Baptist News Global",
+    "Crux — Catholic News",
     "ECA Global",
+    "Surviving Church",
     "MinistryWatch"
   ],
   "sourceCount": 17,
   "itemCount": 18,
   "items": [
+    {
+      "title": "Vatican finds ‘exploding’ caseload of nuns and friars in religious orders abused by superiors",
+      "link": "https://baptistnews.com/article/vatican-finds-exploding-caseload-of-nuns-and-friars-in-religious-orders-abused-by-superiors/",
+      "date": "2026-12-04T15:30:30Z",
+      "source": "Baptist News Global",
+      "cat": "evangelical",
+      "topic": "spiritual-abuse"
+    },
     {
       "title": "Another victim alleges sexual abuse by late Rev. George Clements, demands Archdiocese investigation",
       "link": "https://www.bishop-accountability.org/2026/12/another-victim-alleges-sexual-abuse-by-late-rev-george-clements-demands-archdiocese-investigation/",
@@ -77,14 +85,6 @@
       "source": "MinistryWatch",
       "cat": "accountability",
       "topic": "church-accountability"
-    },
-    {
-      "title": "Former student sues Truett McConnell University and Emir Caner, alleging they knew of sexual abuse by VP",
-      "link": "https://roysreport.com/former-student-sues-truett-mcconnell-university-and-emir-caner-alleging-they-knew-of-sexual-abuse-by-vp/",
-      "date": "2026-12-03T00:00:17Z",
-      "source": "The Roys Report",
-      "cat": "accountability",
-      "topic": "investigations"
     },
     {
       "title": "The Threat of Victims",
